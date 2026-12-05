@@ -1,6 +1,6 @@
 # mobile-lab-server
 
-Notes API whith logic for BSE 6415: Express server with a Mongodb database.
+Notes API whith logic for BSE 6415: Express server with a Mongodb Atlas database.
 
 ## Team
 
